@@ -1,0 +1,151 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  background: linear-gradient(135deg, #ffffff 0%, #725ac3 50%, #0a0762 100%);
+}
+
+.dark body {
+  background: linear-gradient(135deg, #2d3748 0%, #4b5e99 50%, #0a0762 100%);
+}
+
+/* Existing Styles */
+.home-welcome {
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(10px);
+}
+
+.home-welcome h2 {
+  color: #6366f1; /* Blue-purple hue from the first image */
+}
+
+.home-card {
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.home-card:hover {
+  transform: translateY(-5px) rotate(1deg);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.home-card .icon-container {
+  background-color: #6b46c1; /* Purple background for icons */
+  border-radius: 50%;
+  transition: background-color 0.2s ease, transform 0.3s ease;
+}
+
+.home-card:hover .icon-container {
+  background-color: #553c9a; /* Darker purple on hover */
+  transform: scale(1.1);
+}
+
+.dark .home-welcome {
+  background: rgba(31, 41, 55, 0.9);
+}
+
+.dark .home-card {
+  background-color: #2d3748;
+}
+
+/* Dashboard Styles */
+.rounded-full {
+  border-radius: 9999px; /* Already provided by Tailwind */
+}
+
+.font-semibold {
+  font-weight: 600; /* Already provided by Tailwind */
+}
+
+/* New Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.5s ease-out forwards;
+}
+
+.slide-in-left {
+  animation: slideInLeft 0.5s ease-out forwards;
+}
+
+.slide-in-right {
+  animation: slideInRight 0.5s ease-out forwards;
+}
+
+.pulse {
+  animation: pulse 0.3s ease-in-out;
+}
+
+.rotate-on-hover:hover {
+  animation: rotate 1s linear infinite;
+}
+
+.mood-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.mood-card:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.date-input-focus {
+  transition: all 0.3s ease;
+}
+
+.date-input-focus:focus {
+  transform: scale(1.02);
+  border-color: #a855f7; /* Purple ring on focus */
+}
